@@ -1,7 +1,7 @@
 ---
 version: alpha
-name: Caramel Popcorn
-description: Warm caramel clarity for a practical, people-first operations company.
+name: 카라멜팝콘
+description: 실용적이고 사람 중심인 운영 회사를 위한 따뜻하고 명료한 카라멜 톤.
 colors:
   primary: "#2B1B14"
   secondary: "#6E5548"
@@ -97,10 +97,10 @@ components:
 
 ## Colors
 
-- **Primary:** 핵심 텍스트, 제목, 안정적인 배경.
-- **Accent:** 한 화면의 최우선 CTA, 핵심 상태 강조. 장식용으로 남용하지 않는다.
-- **Background / Surface:** 종이 같은 따뜻한 바탕과 읽기 쉬운 카드 대비.
-- **Positive / Warning / Danger:** 상태의 의미를 전달할 때만 쓴다. 색상만으로 상태를 전달하지 않는다.
+- **주색:** 핵심 텍스트, 제목, 안정적인 배경.
+- **강조색:** 한 화면의 최우선 행동, 핵심 상태 강조. 장식용으로 남용하지 않는다.
+- **배경 / 표면색:** 종이 같은 따뜻한 바탕과 읽기 쉬운 카드 대비.
+- **성공 / 경고 / 위험:** 상태의 의미를 전달할 때만 쓴다. 색상만으로 상태를 전달하지 않는다.
 
 ## Typography
 
@@ -119,7 +119,7 @@ components:
 
 ## Shapes
 
-버튼은 `{rounded.md}`, 일반 카드는 `{rounded.lg}`를 사용한다. pill 형태는 상태·필터처럼 짧은 분류에만 사용한다.
+버튼은 `{rounded.md}`, 일반 카드는 `{rounded.lg}`를 사용한다. 알약형은 상태·필터처럼 짧은 분류에만 사용한다.
 
 ## Components
 
@@ -129,12 +129,12 @@ components:
 
 ## Do's and Don'ts
 
-**Do**
+**권장**
 - 한 화면에 하나의 시각적 우선순위를 만든다.
 - 본문과 배경 대비를 유지한다.
 - 아이콘에는 텍스트 라벨 또는 접근 가능한 이름을 붙인다.
 
-**Don't**
+**피해야 할 것**
 - 오렌지 계열을 여러 행동에 동시에 쓰지 않는다.
 - 색만으로 오류·성공을 구분하지 않는다.
 - 작은 회색 텍스트로 핵심 정보를 숨기지 않는다.

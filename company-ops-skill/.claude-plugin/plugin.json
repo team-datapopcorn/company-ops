@@ -1,6 +1,6 @@
 {
   "name": "caramel-popcorn-company-ops",
-  "description": "Company operations template guide for Claude Code workshops and team setup.",
+  "description": "Claude Code 수업과 팀 설정을 위한 회사 운영 템플릿 안내 플러그인.",
   "version": "0.1.0",
   "author": {
     "name": "Caramel Popcorn Template Contributors"

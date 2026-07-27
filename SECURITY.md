@@ -1,12 +1,12 @@
-# Security Policy
+# 보안 정책
 
-## Do not commit
+## 커밋 금지 항목
 
-- API keys, tokens, passwords, private keys
-- Customer, learner, employee, or partner personal data
-- Real contracts, invoices, bank details, or internal screenshots
-- Private workspace URLs or access invitations
+- API 키, 토큰, 비밀번호, 개인 키
+- 고객, 수강생, 임직원, 파트너의 개인정보
+- 실제 계약서, 인보이스, 계좌 정보, 내부 스크린샷
+- 비공개 작업공간 URL, 초대 링크, 접근 권한 정보
 
-## Report a problem
+## 문제 제보
 
-If you find sensitive material in this repository, do not open a public issue with the value. Contact the repository owner privately, revoke/rotate exposed credentials, and remove the material from history if required.
+이 저장소에서 민감한 정보를 발견하면 값을 공개 이슈에 올리지 않는다. 저장소 소유자에게 비공개로 알리고, 노출된 자격 증명을 폐기·교체하며, 필요하면 Git 기록에서도 제거한다.

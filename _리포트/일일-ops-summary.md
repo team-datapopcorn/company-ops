@@ -1,8 +1,8 @@
 # 일일 운영 요약 템플릿
 
-- Owner: Operations Lead
-- Review: 분기 1회
-- Status: template
+- 담당: 운영 담당
+- 검토 주기: 분기 1회
+- 상태: 템플릿
 
 ```md
 # YYYY-MM-DD 운영 요약

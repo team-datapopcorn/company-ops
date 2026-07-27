@@ -1,8 +1,8 @@
 # AI 도구 안전 사용
 
-- Owner: Operations Lead
-- Review: 분기 1회
-- Status: draft
+- 담당: 운영 담당
+- 검토 주기: 분기 1회
+- 상태: 초안
 
 ## 허용되는 작업
 

@@ -1,4 +1,4 @@
-# 카라멜팝콘 Company Ops Template
+# 카라멜팝콘 회사 운영 템플릿
 
 가상의 회사 **카라멜팝콘**을 예시로 만든 공개 회사 운영 Markdown 템플릿. 강의·워크숍·사내 운영 시스템 설계 실습용이다.
 
@@ -6,7 +6,7 @@
 
 ## Claude Code 플러그인 설치
 
-이 저장소는 Claude Code marketplace로 등록할 수 있다. 아래 명령을 Claude Code 세션에서 실행한다.
+이 저장소는 Claude Code 마켓플레이스로 등록할 수 있다. 아래 명령을 Claude Code 세션에서 실행한다.
 
 ```text
 /plugin marketplace add team-datapopcorn/company-ops
@@ -19,14 +19,14 @@
 /caramel-popcorn-company-ops:company-ops 우리 팀의 주간 운영 리뷰와 역할 문서를 시작해줘
 ```
 
-> Plugin은 운영체계 설정을 안내한다. 실제 Markdown 템플릿을 쓰려면 이 저장소를 Fork 또는 Template으로 복제한다.
+> 플러그인은 운영체계 설정을 안내한다. 실제 Markdown 템플릿을 쓰려면 이 저장소를 포크 또는 템플릿으로 복제한다.
 
 ## 시작하기
 
-1. 이 저장소를 Fork 또는 Template으로 복제한다.
+1. 이 저장소를 포크 또는 템플릿으로 복제한다.
 2. `카라멜팝콘`을 자신의 조직명으로 바꾼다.
 3. `TEMPLATE-GUIDE.md` 순서대로 실제 운영 정본과 담당자를 연결한다.
-4. 확정되지 않은 값은 `draft` 또는 `확인 필요`로 남긴다.
+4. 확정되지 않은 값은 `초안` 또는 `확인 필요`로 남긴다.
 
 ## 구조
 
@@ -36,8 +36,8 @@
 - `_리포트/` — 일일·주간·월간·사고 보고 템플릿
 - `_프로젝트/` — 프로젝트 시작·종료·문서 변경 템플릿
 - `_정리함/` — 폐기 전 참고 자료
-- `design/` — `DESIGN.md` 원본 및 Tailwind/DTCG 토큰 export
-- `company-ops-skill/` — marketplace 설치용 Claude Code plugin
+- `design/` — `DESIGN.md` 원본 및 Tailwind/DTCG 토큰 내보내기
+- `company-ops-skill/` — 마켓플레이스 설치용 Claude Code 플러그인
 
 ## 운영 원칙
 

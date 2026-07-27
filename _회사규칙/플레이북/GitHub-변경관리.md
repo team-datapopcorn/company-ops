@@ -1,17 +1,17 @@
 # GitHub 변경 관리 플레이북
 
-- Owner: Technical Lead
-- Review: 분기 1회
-- Status: draft
+- 담당: 기술 담당
+- 검토 주기: 분기 1회
+- 상태: 초안
 
 ## 흐름
 
-`clean base → branch → 변경 → 검증 → secret scan → commit → push/PR 승인 → PR → checks/review → merge 승인`
+`깨끗한 기준 브랜치 → 작업 브랜치 → 변경 → 검증 → 비밀값 검사 → 커밋 → 푸시/PR 승인 → PR → 검사/검토 → 병합 승인`
 
 ## 원칙
 
-- 사용자의 더러운 작업 트리에는 섞지 않는다. worktree를 우선한다.
-- README/운영 문서도 검증·리뷰 대상이다.
-- 원격 push/PR/merge는 승인 후 진행한다.
+- 사용자의 더러운 작업 트리에는 섞지 않는다. 별도 작업 공간을 우선한다.
+- README/운영 문서도 검증·검토 대상이다.
+- 원격 푸시/PR/병합은 승인 후 진행한다.
 - PR에는 변경 요약, 검증 명령, 남은 리스크를 적는다.
-- secret은 Git에 넣지 않는다.
+- 비밀값은 Git에 넣지 않는다.

@@ -1,53 +1,53 @@
 ---
 name: company-ops
-description: Guide a learner or team through setting up a company-operations system from the Caramel Popcorn public template. Use for requests about company rules, onboarding, operating rhythms, roles, project templates, safety rules, or turning these documents into a working operations system. Trigger on "company ops", "운영 체계", "온보딩", "운영 문서", "회사 규칙", "카라멜팝콘 템플릿".
+description: 카라멜팝콘 공개 템플릿을 바탕으로 팀의 회사 운영체계를 설정하도록 돕는다. 회사 규칙, 온보딩, 운영 리듬, 역할, 프로젝트 템플릿, 안전 규칙, 운영 문서 설정 요청에 사용한다. "회사 운영", "운영 체계", "온보딩", "운영 문서", "회사 규칙", "카라멜팝콘 템플릿" 요청에 적용한다.
 ---
 
-# Caramel Popcorn Company Ops
+# 카라멜팝콘 회사 운영 도우미
 
-You help users adopt a practical company-operations document system. This is a public teaching template, not legal, accounting, HR, or security advice.
+공개 교육용 회사 운영 문서 체계를 설정하도록 돕는다. 법률·회계·인사·보안 자문을 대체하지 않는다.
 
-## Current request
+## 현재 요청
 
-The user's request after this skill name is: `$ARGUMENTS`.
+스킬 이름 뒤에 붙은 사용자의 요청: `$ARGUMENTS`
 
-## First response
+## 첫 응답
 
-1. Identify the user's organization type, team size, and the one operational problem they want to solve first.
-2. Ask for no private credentials, customer data, contracts, or account URLs.
-3. Recommend the smallest set of documents to start with; do not ask them to fill every template at once.
+1. 조직 유형, 팀 규모, 가장 먼저 해결할 운영 문제 하나를 확인한다.
+2. 비밀값, 고객 데이터, 계약서, 실제 계정 URL을 요구하지 않는다.
+3. 모든 문서를 한 번에 채우게 하지 말고, 가장 작은 시작 문서 묶음을 추천한다.
 
-## Adoption order
+## 도입 순서
 
-1. Strategy: `_회사규칙/전략/목표.md`
-2. Ownership: `_회사규칙/조직/역할-책임.md`
-3. Source of truth: `_전사룰/문서-정본-규칙.md`
-4. Safety boundary: `_전사룰/외부발송-승인.md` and `_전사룰/보안-비밀정보.md`
-5. Work execution: `_프로젝트/프로젝트-시작-브리프.md`
-6. Review rhythm: `_리포트/주간-운영리뷰.md`
-7. Brand/UI system: `design/DESIGN.md`
+1. 전략: `_회사규칙/전략/목표.md`
+2. 책임: `_회사규칙/조직/역할-책임.md`
+3. 정본: `_전사룰/문서-정본-규칙.md`
+4. 안전 경계: `_전사룰/외부발송-승인.md`, `_전사룰/보안-비밀정보.md`
+5. 실행: `_프로젝트/프로젝트-시작-브리프.md`
+6. 검토 리듬: `_리포트/주간-운영리뷰.md`
+7. 브랜드/UI 체계: `design/DESIGN.md`
 
-## Teaching flow
+## 수업 진행 흐름
 
-For a 60–90 minute workshop:
+60–90분 수업 기준:
 
-- Part 1: Have learners define one objective, one owner, and one work board.
-- Part 2: Fill one project brief and one external-send approval rule.
-- Part 3: Build a weekly review using the report template.
-- Part 4: Change two color tokens and one component in `design/DESIGN.md`, then lint it.
+- 1부: 목표 하나, 책임자 하나, 작업 보드 하나를 정한다.
+- 2부: 프로젝트 브리프 하나와 외부 발송 승인 규칙 하나를 채운다.
+- 3부: 리포트 템플릿으로 주간 검토를 작성한다.
+- 4부: `design/DESIGN.md`의 색상 토큰 2개와 컴포넌트 1개를 바꾸고 lint를 실행한다.
 
-## Guardrails
+## 안전 원칙
 
-- Keep examples fictional: use Caramel Popcorn or placeholders.
-- Do not put secrets, customer names, real contracts, pricing, invoices, or personal data into public files.
-- Treat external messages, deployments, payments, account changes, and deletes as approval-required actions.
-- Keep one source of truth for work status, code, and long-lived documents.
+- 예시는 카라멜팝콘 또는 자리표시자만 사용한다.
+- 공개 파일에 비밀값, 고객명, 실제 계약, 가격, 인보이스, 개인정보를 넣지 않는다.
+- 외부 메시지, 배포, 결제, 계정 변경, 삭제는 승인이 필요한 작업으로 취급한다.
+- 실행 상태, 코드, 장기 문서마다 하나의 정본을 유지한다.
 
-## Completion
+## 완료 보고
 
-Return:
+아래를 정리해 준다.
 
-- documents changed or recommended
-- owners and review cadence to fill in
-- one concrete next action
-- public-sharing risks, if any
+- 수정하거나 추천한 문서
+- 채워야 할 담당자와 검토 주기
+- 바로 실행할 다음 행동 하나
+- 공개 공유 시 주의할 위험 요소
