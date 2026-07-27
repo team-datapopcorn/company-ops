@@ -4,6 +4,23 @@
 
 > 실제 회사명, 고객 정보, 계약, 가격, 계정, 비밀값을 포함하지 않는다.
 
+## Claude Code 플러그인 설치
+
+이 저장소는 Claude Code marketplace로 등록할 수 있다. 아래 명령을 Claude Code 세션에서 실행한다.
+
+```text
+/plugin marketplace add team-datapopcorn/company-ops
+/plugin install caramel-popcorn-company-ops@company-ops
+```
+
+설치 뒤에는 아래처럼 운영체계 실습을 시작한다.
+
+```text
+/caramel-popcorn-company-ops:company-ops 우리 팀의 주간 운영 리뷰와 역할 문서를 시작해줘
+```
+
+> Plugin은 운영체계 설정을 안내한다. 실제 Markdown 템플릿을 쓰려면 이 저장소를 Fork 또는 Template으로 복제한다.
+
 ## 시작하기
 
 1. 이 저장소를 Fork 또는 Template으로 복제한다.
@@ -19,7 +36,8 @@
 - `_리포트/` — 일일·주간·월간·사고 보고 템플릿
 - `_프로젝트/` — 프로젝트 시작·종료·문서 변경 템플릿
 - `_정리함/` — 폐기 전 참고 자료
-- `DESIGN.md` — 카라멜팝콘 디자인 시스템 토큰·컴포넌트 패턴
+- `design/` — `DESIGN.md` 원본 및 Tailwind/DTCG 토큰 export
+- `company-ops-skill/` — marketplace 설치용 Claude Code plugin
 
 ## 운영 원칙
 

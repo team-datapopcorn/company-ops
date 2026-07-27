@@ -1,0 +1,14 @@
+{
+  "name": "company-ops",
+  "description": "Claude Code plugins for the Caramel Popcorn company operations template.",
+  "owner": {
+    "name": "Caramel Popcorn Template Contributors"
+  },
+  "plugins": [
+    {
+      "name": "caramel-popcorn-company-ops",
+      "source": "./company-ops-skill",
+      "description": "Guide a team through adopting the public company-operations Markdown template."
+    }
+  ]
+}

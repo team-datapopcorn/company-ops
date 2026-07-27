@@ -7,7 +7,7 @@
 - 실제 회사, 고객, 수강생, 계약, 계정 정보를 넣지 않는다.
 - 문서는 재사용 가능한 규칙·체크리스트·가상 예시 중심으로 쓴다.
 - 새 운영 규칙은 Owner, Review, Status를 함께 적는다.
-- `DESIGN.md` 변경은 lint를 통과해야 한다.
+- `design/DESIGN.md` 변경은 lint를 통과해야 한다.
 
 ## Pull request
 

@@ -1,0 +1,9 @@
+{
+  "name": "caramel-popcorn-company-ops",
+  "description": "Company operations template guide for Claude Code workshops and team setup.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Caramel Popcorn Template Contributors"
+  },
+  "repository": "https://github.com/team-datapopcorn/company-ops"
+}
