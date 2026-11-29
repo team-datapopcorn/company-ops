@@ -1,0 +1,25 @@
+id: harness_gate_passes
+name: 하네스 게이트 통과 수
+description: 게이트를 통과한 실행 수
+owner: 운영 담당
+status: certified
+version: 1
+type: simple
+dataset: harness_runs
+measure:
+  agg: count_distinct
+  column: run_id
+time: started_at
+filters:
+  - "gate == pass"
+unit: count
+grain: [day, week, month]
+dimensions: [job]
+sensitivity: internal
+valid_range:
+  min: 0
+  max: 1000
+decision: "[[게이트-운영]]"
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

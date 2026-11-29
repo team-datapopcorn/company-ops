@@ -9,6 +9,7 @@
 - 새 운영 규칙에는 담당, 검토 주기, 상태를 함께 적는다.
 - `design/DESIGN.md` 변경은 lint를 통과해야 한다.
 - `llm-wiki/` 변경은 `python3 llm-wiki/tools/wiki_lint.py --strict`를 통과해야 한다.
+- `metric-store/` 변경은 `python3 metric-store/tools/metric_lint.py`를 통과해야 한다. 지표 정의를 바꾸면 `version`과 `changelog`를 같이 고친다.
 - 하네스 문서의 사례는 가상으로 바꾼다. 실제 사고를 옮길 때도 회사·사람·계정·금액을 지운다.
 
 ## Pull Request

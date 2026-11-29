@@ -1,0 +1,27 @@
+id: workshop_paid_seats
+name: 워크숍 판매 좌석 수 (회차일 기준)
+description: 결제 완료 신청을 회차 진행일 기준으로 센다. 정원 대비 판매율의 분자.
+owner: 교육 담당
+status: certified
+version: 1
+type: simple
+dataset: workshop_applications
+measure:
+  agg: count_distinct
+  column: application_id
+time: session_date
+filters:
+  - "status == paid"
+unit: count
+grain: [month]
+dimensions: [session_id]
+sensitivity: internal
+valid_range:
+  min: 0
+  max: 40
+decision: "[[전환율-정의-분리]]"
+caveats:
+  - 같은 결제 건이 workshop_paid_applications 와 다른 달에 잡힐 수 있다. 시간 기준이 다르기 때문이다.
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

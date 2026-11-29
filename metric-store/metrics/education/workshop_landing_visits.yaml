@@ -1,0 +1,23 @@
+id: workshop_landing_visits
+name: 워크숍 랜딩 방문 수
+description: 워크숍 랜딩 페이지 방문 수. 봇은 원천 단계에서 이미 빠져 있다.
+owner: 마케팅 담당
+status: certified
+version: 1
+type: simple
+dataset: landing_visits
+measure:
+  agg: count_distinct
+  column: visit_id
+time: visited_at
+unit: count
+grain: [day, week, month]
+dimensions: [channel]
+sensitivity: internal
+valid_range:
+  min: 50
+  max: 2000
+decision: "[[전환율-정의-분리]]"
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 전환율 분리 결정 때 분모로 쓰려고 인증"

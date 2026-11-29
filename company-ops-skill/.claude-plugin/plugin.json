@@ -1,11 +1,19 @@
 {
   "name": "caramel-popcorn-company-ops",
-  "description": "회사 운영 문서, 회사 하네스(AI 에이전트 규칙·게이트·원장), 사내 LLM-wiki 설정을 안내하는 교육용 플러그인.",
-  "version": "0.2.0",
+  "description": "회사 운영 문서, 회사 하네스(AI 에이전트 규칙·게이트·원장), 메트릭스토어(지표 정의), 사내 LLM-wiki 설정을 안내하는 교육용 플러그인.",
+  "version": "0.3.0",
   "author": {
     "name": "Caramel Popcorn Template Contributors"
   },
   "repository": "https://github.com/team-datapopcorn/company-ops",
   "license": "MIT",
-  "keywords": ["company-ops", "harness", "agents-md", "llm-wiki", "workshop"]
+  "keywords": [
+    "company-ops",
+    "harness",
+    "agents-md",
+    "metric-store",
+    "semantic-layer",
+    "llm-wiki",
+    "workshop"
+  ]
 }

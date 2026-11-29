@@ -7,6 +7,7 @@
   python3 tools/wiki_lint.py --strict     # 경고도 실패로
 
 오류(exit 1): 프론트매터 · 필수 필드 · 끊긴 링크 · 없는 원문 경로 · index 누락 · log 형식 · 민감정보
+            · metrics: 에 적은 지표 id 가 ../metric-store 에 없음
 경고: 고아 페이지 · 누락 개념 후보 · 원문(raw/)의 민감정보
 """
 from __future__ import annotations
@@ -140,6 +141,9 @@ def main() -> int:
     if "log" not in pages:
         errors.append("[log] wiki/log.md 가 없다")
 
+    ms = root.parent / "metric-store" / "metrics"
+    metric_ids = {p.stem for p in ms.rglob("*.yaml")} if ms.exists() else None
+
     inbound = defaultdict(set)
     emphasis = defaultdict(set)
     for slug, pg in pages.items():
@@ -184,6 +188,15 @@ def main() -> int:
             for s in srcs:
                 if s.startswith("raw/") and not (root / s).exists():
                     errors.append(f"[출처] {pg['rel']}: 없는 원문 경로 {s}")
+            mets = fm.get("metrics") or []
+            if not isinstance(mets, list):
+                errors.append(f"[지표] {pg['rel']}: metrics 는 리스트여야 한다")
+                mets = []
+            if mets and metric_ids is None:
+                warnings.append(f"[지표] {pg['rel']}: metrics 를 썼지만 ../metric-store 가 없어 대조하지 못했다")
+            for mid in mets if metric_ids is not None else []:
+                if mid not in metric_ids:
+                    errors.append(f"[지표] {pg['rel']}: 메트릭스토어에 없는 지표 id '{mid}'")
             links = fm.get("links") or []
             if not isinstance(links, list):
                 errors.append(f"[링크] {pg['rel']}: links 는 리스트여야 한다")

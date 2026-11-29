@@ -1,0 +1,25 @@
+id: wiki_queries_total
+name: 위키 질문 수
+description: 사내 위키에 들어온 질문 수 (봇·에이전트·사람)
+owner: 운영 담당
+status: certified
+version: 1
+type: simple
+dataset: wiki_queries
+measure:
+  agg: count_distinct
+  column: query_id
+time: asked_at
+unit: count
+grain: [week, month]
+dimensions: [asker]
+sensitivity: internal
+valid_range:
+  min: 1
+  max: 5000
+decision: "[[정본-라우팅]]"
+caveats:
+  - 위키를 만들어 두고 아무도 안 읽으면 이 값이 0 에 가깝다. 가장 흔한 실패다.
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

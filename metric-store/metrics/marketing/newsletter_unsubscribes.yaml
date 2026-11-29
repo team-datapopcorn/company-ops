@@ -1,0 +1,25 @@
+id: newsletter_unsubscribes
+name: 뉴스레터 구독 해지
+description: 구독 해지 이벤트 수
+owner: 마케팅 담당
+status: certified
+version: 1
+type: simple
+dataset: newsletter_subscriber_events
+measure:
+  agg: count_distinct
+  column: event_id
+time: occurred_at
+filters:
+  - "event == unsubscribe"
+unit: count
+grain: [week, month]
+dimensions: []
+sensitivity: internal
+valid_range:
+  min: 0
+  max: 500
+decision: "[[뉴스레터-게이트-운영-전환]]"
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

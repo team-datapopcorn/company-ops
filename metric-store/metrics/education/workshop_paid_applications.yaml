@@ -1,0 +1,27 @@
+id: workshop_paid_applications
+name: 워크숍 결제 완료 신청 수 (신청일 기준)
+description: 결제까지 끝난 신청 건수를 신청서 제출일 기준으로 센다. 전환율의 분자.
+owner: 교육 담당
+status: certified
+version: 1
+type: simple
+dataset: workshop_applications
+measure:
+  agg: count_distinct
+  column: application_id
+time: submitted_at
+filters:
+  - "status == paid"
+unit: count
+grain: [week, month]
+dimensions: [channel, session_id]
+sensitivity: internal
+valid_range:
+  min: 1
+  max: 300
+decision: "[[전환율-정의-분리]]"
+caveats:
+  - 회차 진행일 기준으로 세려면 workshop_paid_seats 를 쓴다 (정원 대비 판매율용)
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

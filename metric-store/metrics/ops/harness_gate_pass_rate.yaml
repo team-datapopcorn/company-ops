@@ -1,0 +1,22 @@
+id: harness_gate_pass_rate
+name: 하네스 게이트 통과율
+description: 하네스 실행 중 게이트를 통과한 비율. 게이트 운영 단계로 올릴지, 다시 승인 운영으로 내릴지 판단한다.
+owner: 운영 담당
+status: certified
+version: 1
+type: ratio
+numerator: harness_gate_passes
+denominator: harness_runs_total
+unit: percent
+grain: [week, month]
+dimensions: [job]
+sensitivity: internal
+valid_range:
+  min: 0.8
+  max: 1.0
+decision: "[[게이트-운영]]"
+caveats:
+  - 100% 가 계속되면 게이트가 아무것도 안 걸러내는지 의심한다. 일부러 틀린 입력을 넣어 멈추는지 분기마다 확인한다.
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

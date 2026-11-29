@@ -1,0 +1,20 @@
+id: workshop_signup_conversion
+name: (폐기) 워크숍 전환율
+description: 분모가 정의되지 않아 사람마다 다르게 계산하던 옛 지표. 쓰지 않는다.
+owner: 교육 담당
+status: deprecated
+version: 1
+type: ratio
+numerator: workshop_paid_applications
+denominator: workshop_applications_submitted
+unit: percent
+grain: [month]
+dimensions: []
+sensitivity: internal
+replaced_by: [landing_to_paid_rate, application_to_paid_rate]
+decision: "[[전환율-정의-분리]]"
+caveats:
+  - 2026-11-27 같은 이름으로 4.1% 와 62% 가 동시에 보고됐다. 분모가 달랐다.
+updated: 2026-11-28
+changelog:
+  - "v1 2026-07-01: 최초 정의 (분모를 적지 않음) → 2026-11-28 폐기"

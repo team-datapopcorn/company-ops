@@ -1,0 +1,110 @@
+# 원천 데이터셋 정의 — 지표가 읽는 "테이블"의 계약서
+# 실무에서는 데이터 웨어하우스 테이블(dbt 모델 등)을 가리킨다. 템플릿은 data/*.csv 를 쓴다.
+datasets:
+  landing_visits:
+    file: data/landing_visits.csv
+    description: 워크숍 랜딩 페이지 방문 1건 = 1행 (봇 제외 후)
+    primary_key: visit_id
+    time_columns: [visited_at]
+    timezone: Asia/Seoul
+    owner: 마케팅 담당
+    freshness: 매일 06:00
+    columns:
+      visit_id: 방문 ID
+      visited_at: 방문 시각 (KST)
+      channel: 유입 채널 (instagram / newsletter / search / referral)
+  workshop_applications:
+    file: data/workshop_applications.csv
+    description: 워크숍 신청서 1건 = 1행. 결제·취소는 status 로 갱신된다
+    primary_key: application_id
+    time_columns: [submitted_at, session_date]
+    timezone: Asia/Seoul
+    owner: 교육 담당
+    freshness: 매일 06:00
+    columns:
+      application_id: 신청 ID
+      submitted_at: 신청서 제출 시각 (KST)
+      session_id: 회차 ID
+      session_date: 회차 진행일
+      channel: 유입 채널
+      status: submitted / paid / cancelled / test
+  workshop_sessions:
+    file: data/workshop_sessions.csv
+    description: 워크숍 회차 1개 = 1행
+    primary_key: session_id
+    time_columns: [session_date]
+    timezone: Asia/Seoul
+    owner: 교육 담당
+    freshness: 회차 개설 시
+    columns:
+      session_id: 회차 ID
+      session_date: 회차 진행일
+      capacity: 정원
+  newsletter_issues:
+    file: data/newsletter_issues.csv
+    description: 뉴스레터 회차 1개 = 1행 (발송 도구 집계)
+    primary_key: issue_key
+    time_columns: [sent_at]
+    timezone: Asia/Seoul
+    owner: 마케팅 담당
+    freshness: 발송 48시간 후 확정
+    columns:
+      issue_key: 회차 키 (하네스 원장 키와 같다)
+      sent_at: 발송 시각
+      sent: 발송 대상 수
+      delivered: 도달 수 (반송 제외)
+      opened: 열람 수
+      bounced: 반송 수
+  newsletter_subscriber_events:
+    file: data/newsletter_subscriber_events.csv
+    description: 구독·구독 해지 이벤트 1건 = 1행
+    primary_key: event_id
+    time_columns: [occurred_at]
+    timezone: Asia/Seoul
+    owner: 마케팅 담당
+    freshness: 매일 06:00
+    columns:
+      event_id: 이벤트 ID
+      occurred_at: 발생 시각
+      event: subscribe / unsubscribe
+  harness_runs:
+    file: data/harness_runs.csv
+    description: 하네스 실행 1회 = 1행 (하네스 원장에서 매일 추출)
+    primary_key: run_id
+    time_columns: [started_at]
+    timezone: Asia/Seoul
+    owner: 운영 담당
+    freshness: 매일 11:00
+    columns:
+      run_id: 실행 ID
+      started_at: 시작 시각
+      job: 하네스 이름
+      gate: pass / fail
+      state: published / gate_failed
+  wiki_queries:
+    file: data/wiki_queries.csv
+    description: 사내 위키에 들어온 질문 1건 = 1행 (위키 log 의 query 줄에서 추출)
+    primary_key: query_id
+    time_columns: [asked_at]
+    timezone: Asia/Seoul
+    owner: 운영 담당
+    freshness: 매일 11:00
+    columns:
+      query_id: 질문 ID
+      asked_at: 질문 시각
+      asker: slack-bot / agent:* / human
+      answered_from: wiki (위키로 답함) / source (원문을 다시 읽음) / none (답 못 함)
+  workshop_payments:
+    file: null
+    access: restricted
+    description: 결제 1건 = 1행. 금액이 있어 권한 제한 정본에만 있다 (이 템플릿에는 파일 없음)
+    primary_key: payment_id
+    time_columns: [paid_at]
+    timezone: Asia/Seoul
+    owner: 경영 책임자
+    freshness: 매일 06:00
+    columns:
+      payment_id: 결제 ID
+      paid_at: 결제 시각
+      amount_krw: 결제 금액 [민감]
+      refunded: 환불 여부

@@ -1,0 +1,23 @@
+id: newsletter_delivered
+name: 뉴스레터 도달 수
+description: 발송 대상 중 반송되지 않고 도달한 수
+owner: 마케팅 담당
+status: certified
+version: 1
+type: simple
+dataset: newsletter_issues
+measure:
+  agg: sum
+  column: delivered
+time: sent_at
+unit: count
+grain: [week, month]
+dimensions: [issue_key]
+sensitivity: internal
+valid_range:
+  min: 100
+  max: 50000
+decision: "[[뉴스레터-게이트-운영-전환]]"
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"
