@@ -1,6 +1,7 @@
 {
   "name": "company-ops",
-  "description": "카라멜팝콘 회사 운영 템플릿용 Claude Code 플러그인 모음.",
+  "description": "카라멜팝콘 회사 운영 템플릿용 Claude Code 플러그인 모음. 회사 하네스와 사내 LLM-wiki 포함 (2026.12).",
+  "version": "0.2.0",
   "owner": {
     "name": "Caramel Popcorn Template Contributors"
   },
@@ -8,7 +9,8 @@
     {
       "name": "caramel-popcorn-company-ops",
       "source": "./company-ops-skill",
-      "description": "공개 회사 운영 Markdown 템플릿 도입을 안내한다."
+      "description": "회사 운영 문서, 회사 하네스, 사내 LLM-wiki 도입을 안내한다. 스킬: company-ops, llm-wiki.",
+      "version": "0.2.0"
     }
   ]
 }
