@@ -1,0 +1,27 @@
+id: workshop_revenue_krw
+name: 워크숍 매출 (원)
+description: 결제 금액 합계에서 환불을 뺀 값
+owner: 경영 책임자
+status: certified
+version: 1
+type: simple
+dataset: workshop_payments
+measure:
+  agg: sum
+  column: amount_krw
+time: paid_at
+filters:
+  - "refunded != true"
+unit: krw
+grain: [month]
+dimensions: []
+sensitivity: restricted
+valid_range:
+  min: 0
+  max: 999999999
+decision: "[[워크숍-가격-동결]]"
+caveats:
+  - 권한 제한 지표다. 값은 경영 리뷰 정본에서만 본다. 위키·공개 문서에 숫자를 옮기지 않는다.
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

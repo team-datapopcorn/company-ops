@@ -1,0 +1,25 @@
+id: harness_runs_total
+name: 하네스 실행 수
+description: 하네스가 실행된 횟수
+owner: 운영 담당
+status: certified
+version: 1
+type: simple
+dataset: harness_runs
+measure:
+  agg: count_distinct
+  column: run_id
+time: started_at
+unit: count
+grain: [day, week, month]
+dimensions: [job]
+sensitivity: internal
+valid_range:
+  min: 1
+  max: 1000
+decision: "[[게이트-운영]]"
+caveats:
+  - 0 이면 성공이 아니라 "아무것도 안 돌았다"다. 감시가 경고한다.
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

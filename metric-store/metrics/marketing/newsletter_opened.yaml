@@ -1,0 +1,23 @@
+id: newsletter_opened
+name: 뉴스레터 열람 수
+description: 도달한 메일 중 열람된 수 (발송 도구 기준)
+owner: 마케팅 담당
+status: certified
+version: 1
+type: simple
+dataset: newsletter_issues
+measure:
+  agg: sum
+  column: opened
+time: sent_at
+unit: count
+grain: [week, month]
+dimensions: [issue_key]
+sensitivity: internal
+valid_range:
+  min: 0
+  max: 50000
+decision: "[[뉴스레터-게이트-운영-전환]]"
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

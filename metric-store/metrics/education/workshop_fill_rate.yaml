@@ -1,0 +1,23 @@
+id: workshop_fill_rate
+name: 워크숍 정원 판매율
+description: 회차 정원 중 결제된 좌석 비율. 2회차 개설 판단 기준.
+owner: 교육 담당
+status: certified
+version: 1
+type: ratio
+numerator: workshop_paid_seats
+denominator: workshop_capacity
+unit: percent
+grain: [month]
+dimensions: [session_id]
+sensitivity: internal
+valid_range:
+  min: 0.2
+  max: 1.2
+decision: "[[전환율-정의-분리]]"
+caveats:
+  - 100% 를 넘을 수 있다 (정원 외 대기 결제). 120% 를 넘으면 데이터 오류로 본다.
+  - 분자와 분모 모두 회차 진행일 기준이다. 신청일 기준 지표와 섞지 않는다.
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

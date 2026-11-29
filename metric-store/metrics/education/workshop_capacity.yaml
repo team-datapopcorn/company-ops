@@ -1,0 +1,23 @@
+id: workshop_capacity
+name: 워크숍 정원 합계
+description: 회차 진행일 기준 정원 합계
+owner: 교육 담당
+status: certified
+version: 1
+type: simple
+dataset: workshop_sessions
+measure:
+  agg: sum
+  column: capacity
+time: session_date
+unit: count
+grain: [month]
+dimensions: [session_id]
+sensitivity: internal
+valid_range:
+  min: 1
+  max: 200
+decision: "[[전환율-정의-분리]]"
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

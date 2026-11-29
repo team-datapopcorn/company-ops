@@ -1,0 +1,24 @@
+id: landing_to_paid_rate
+name: 랜딩→결제 전환율
+description: 랜딩 페이지 방문 중 결제까지 간 비율. 마케팅 채널 효율을 볼 때 쓴다.
+owner: 마케팅 담당
+status: certified
+version: 2
+type: ratio
+numerator: workshop_paid_applications
+denominator: workshop_landing_visits
+unit: percent
+grain: [week, month]
+dimensions: [channel]
+sensitivity: internal
+valid_range:
+  min: 0.01
+  max: 0.15
+decision: "[[전환율-정의-분리]]"
+caveats:
+  - 방문과 결제가 같은 기간에 일어났다고 가정한다. 방문 후 2주 뒤 결제하면 다른 주로 잡힌다.
+  - 방문 ID 는 사람이 아니다. 같은 사람이 여러 번 오면 분모가 커진다.
+updated: 2026-11-28
+changelog:
+  - "v2 2026-11-28: 옛 '전환율'(workshop_signup_conversion)에서 분리. 분모를 랜딩 방문으로 고정"
+  - "v1 2026-07-01: workshop_signup_conversion 으로 존재 (분모 미정의)"

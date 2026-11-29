@@ -1,0 +1,19 @@
+id: newsletter_net_subscribers
+name: 뉴스레터 순증 구독자
+description: 신규 구독 - 구독 해지
+owner: 마케팅 담당
+status: certified
+version: 1
+type: derived
+expr: "newsletter_new_subscribers - newsletter_unsubscribes"
+unit: count
+grain: [week, month]
+dimensions: []
+sensitivity: internal
+valid_range:
+  min: -100
+  max: 1000
+decision: "[[뉴스레터-게이트-운영-전환]]"
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

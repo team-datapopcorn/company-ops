@@ -1,0 +1,25 @@
+id: wiki_answered_from_wiki
+name: 위키로 답한 질문 수
+description: 원문을 다시 읽지 않고 위키 페이지만으로 답한 질문 수
+owner: 운영 담당
+status: certified
+version: 1
+type: simple
+dataset: wiki_queries
+measure:
+  agg: count_distinct
+  column: query_id
+time: asked_at
+filters:
+  - "answered_from == wiki"
+unit: count
+grain: [week, month]
+dimensions: [asker]
+sensitivity: internal
+valid_range:
+  min: 0
+  max: 5000
+decision: "[[정본-라우팅]]"
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

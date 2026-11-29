@@ -1,0 +1,23 @@
+id: newsletter_open_rate
+name: 뉴스레터 열람률
+description: 도달한 메일 중 열람된 비율. 분모는 발송 수가 아니라 도달 수다.
+owner: 마케팅 담당
+status: certified
+version: 1
+type: ratio
+numerator: newsletter_opened
+denominator: newsletter_delivered
+unit: percent
+grain: [week, month]
+dimensions: [issue_key]
+sensitivity: internal
+valid_range:
+  min: 0.25
+  max: 0.6
+decision: "[[뉴스레터-게이트-운영-전환]]"
+caveats:
+  - 일부 메일 앱은 사람이 안 열어도 미리 불러와 '열람'으로 잡는다. 추이만 보고 절대값을 다른 회사와 비교하지 않는다.
+  - 발송 48시간 뒤에 확정된다. 그 전 값은 낮게 나온다.
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

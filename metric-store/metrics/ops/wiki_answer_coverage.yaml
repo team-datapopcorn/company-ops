@@ -1,0 +1,22 @@
+id: wiki_answer_coverage
+name: 위키 답변 커버리지
+description: 위키에 들어온 질문 중 위키만으로 답한 비율. 위키가 실제로 일을 하는지 보는 지표.
+owner: 운영 담당
+status: certified
+version: 1
+type: ratio
+numerator: wiki_answered_from_wiki
+denominator: wiki_queries_total
+unit: percent
+grain: [week, month]
+dimensions: [asker]
+sensitivity: internal
+valid_range:
+  min: 0.5
+  max: 1.0
+decision: "[[정본-라우팅]]"
+caveats:
+  - 높다고 정답률이 높은 것은 아니다. 월 1회 표본 10건을 사람이 원문과 대조한다.
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"

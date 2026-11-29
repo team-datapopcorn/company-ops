@@ -1,0 +1,27 @@
+id: workshop_applications_submitted
+name: 워크숍 신청서 제출 수
+description: 신청서를 제출한 건수. 테스트 신청은 뺀다. 취소된 신청도 "제출은 했다"로 센다.
+owner: 교육 담당
+status: certified
+version: 1
+type: simple
+dataset: workshop_applications
+measure:
+  agg: count_distinct
+  column: application_id
+time: submitted_at
+filters:
+  - "status != test"
+unit: count
+grain: [week, month]
+dimensions: [channel, session_id]
+sensitivity: internal
+valid_range:
+  min: 5
+  max: 500
+decision: "[[전환율-정의-분리]]"
+caveats:
+  - 같은 사람이 두 번 신청하면 두 건이다 (사람 기준이 아니라 신청서 기준)
+updated: 2026-11-28
+changelog:
+  - "v1 2026-11-28: 최초 인증"
