@@ -11,7 +11,7 @@
 ## 한 장으로 보기
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph 사람이_정하는_것["사람이 정하는 것"]
     R["_회사규칙/ · _전사룰/<br/>무엇을 왜 하나"]
   end
