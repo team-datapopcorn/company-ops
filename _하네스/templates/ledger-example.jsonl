@@ -1,0 +1,4 @@
+{"ts":"2026-11-27T09:00:41+09:00","job":"weekly-newsletter","key":"newsletter-2026-W48","state":"drafted","actor":"agent:newsletter","url":"","gate":"","note":"꼭지 4개"}
+{"ts":"2026-11-27T09:03:10+09:00","job":"weekly-newsletter","key":"newsletter-2026-W48","state":"publish_pending","actor":"agent:newsletter","url":"","gate":"pass","note":"예약 요청 중 네트워크 끊김"}
+{"ts":"2026-11-27T09:06:02+09:00","job":"weekly-newsletter","key":"newsletter-2026-W48","state":"published","actor":"agent:newsletter","url":"https://example.com/newsletter/48","gate":"pass","note":"재전송 없이 예약 목록 조회로 확인"}
+{"ts":"2026-11-27T12:00:05+09:00","job":"weekly-newsletter","key":"newsletter-2026-W48","state":"verified","actor":"watchdog","url":"https://example.com/newsletter/48","gate":"pass","note":"공개 페이지 200"}
